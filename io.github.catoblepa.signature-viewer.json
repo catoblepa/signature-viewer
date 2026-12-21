@@ -180,8 +180,8 @@
         },
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/3b/8f/bff861e3bd5a7cc13bd1f040d22aee8aa32b4f2755bba29b0c31a1d2ae25/multidict-7.2.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-          "sha256": "822a7fcd33f6922b650e1b26594f09d53c5d011fe655fea7ded27b2728ce2a1b",
+          "url": "https://files.pythonhosted.org/packages/b3/9a/4dd5f2f59648d2fcfa02c314ef389832bd68841cc04478ebe46287d3fb07/multidict-7.3.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "59eeca80a385c149e0edc52565664287015d73c89bc16a92dbce6fca1544ff69",
           "x-checker-data": {
             "type": "pypi",
             "name": "multidict",
@@ -240,8 +240,8 @@
         },
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/71/66/ee656e10e45e7b452921a1dacf4a76878c89885fea815f96b1b55e07ec1a/pypdf-7.4.0-py3-none-any.whl",
-          "sha256": "3a424a03c8eb7fee05a7224b74db97f117b2fadb1627bfdee0cf5b27561492e9",
+          "url": "https://files.pythonhosted.org/packages/22/9e/d1dfa9f3fe72390050fff365c34137aab93f9d46771046fdd33ba0281ada/pypdf-7.4.2-py3-none-any.whl",
+          "sha256": "50c057d2928b337757944aff50d9da4f72666381f9f94f3684f490f1380bd3f7",
           "x-checker-data": {
             "type": "pypi",
             "name": "pypdf",
@@ -293,8 +293,8 @@
         },
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
-          "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+          "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+          "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
           "x-checker-data": {
             "type": "pypi",
             "name": "urllib3",
